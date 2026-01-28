@@ -1,0 +1,4 @@
+Hello World!
+01001000 01101111 01101100 01100001 (Hola en binario).
+Keep Calm and Geek On.
+Tu Wi-Fi es lento, pero mis scripts son rápidos.
